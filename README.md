@@ -32,4 +32,4 @@ Open 02_p53_analysis.ipynb in Google Colab or VS code and Run all. The first cel
 
 ### Answer
 
-There is no significant difference in DDB2 expression between TP53 mutant and wild-type lung squamous cell carcinoma (median difference +0.05 on log2 scale, p = 0.67, n = 396 vs 78), therefore the tumours from the patients provide no evidence that DDB2 expression is lowered in response to loss of p53.
+There is no significant difference in DDB2 expression between TP53 mutant and wild-type tumours in lung squamous cell carcinoma (median difference +0.05 on log2 scale, p = 0.67, n = 396 vs 78), therefore the tumours from the patients provide no evidence that DDB2 expression is lowered in response to loss of p53, suggesting that DDB2 is not a p53 target.
